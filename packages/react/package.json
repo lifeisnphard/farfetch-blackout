@@ -25,7 +25,7 @@
   "dependencies": {
     "@castleio/castle-js": "^2.1.15",
     "@types/proper-url-join": "2.1.1",
-    "dompurify": "^2.3.8",
+    "dompurify": "^3.3.3",
     "proper-url-join": "^2.1.1",
     "react-player": "^2.10.1",
     "schema-dts": "^0.8.3",
