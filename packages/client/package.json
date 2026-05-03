@@ -30,11 +30,11 @@
     "proper-url-join": "^2.1.1"
   },
   "devDependencies": {
-    "axios": "1.6.8",
+    "axios": "1.15.0",
     "lodash": "^4.17.21"
   },
   "peerDependencies": {
-    "axios": "1.6.8",
+    "axios": "1.15.0",
     "lodash-es": "^4.17.21"
   },
   "publishConfig": {
